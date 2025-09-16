@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gomoku</title>
+    <link rel="stylesheet" href="singleplayer.css">
+</head>
+<body>
+    <div class="left">
+        <div class="container"></div>
+    </div>
+    <div class="right">
+        <div class="upperRight">
+            <div class="back">
+                <button onclick = "window.location = 'https://harsh-psychedelic-nitrogen.glitch.me/'" class="backButton"></button>
+            </div>
+            <div class="start">
+                <button class="startButton"></button>
+            </div>
+            <div class="timer">
+                Time Left : <div class="timerValue"> </div> s
+            </div>
+            <div class="currentPlayer">Current Player : -</div>
+        </div>
+        <div class="lowerRight">
+            <h3>Gomoku Rules</h3>
+            <ul>
+                <li>1) Black plays first.</li>
+                <li>2) Alternate turns to place stones.</li>
+                <li>3) First to align 5 stones wins!</li>
+            </ul>
+        </div>
+    </div>
+    <script src="singleplayer.js"></script>
+</body>
+</html>
